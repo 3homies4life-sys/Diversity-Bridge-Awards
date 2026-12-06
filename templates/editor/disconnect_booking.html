@@ -1,0 +1,12 @@
+{% extends 'editor/base.html' %}
+{% block content %}
+<p class="eyebrow">Website content · Dates, venues &amp; tickets</p>
+<h1>Disconnect ticket booking?</h1>
+<p class="lead">Remove the saved ticket booking connection for <strong>{{ object.title }}</strong>?</p>
+<dl><dt>Edition</dt><dd>{{ object.edition }}</dd><dt>Event page</dt><dd>{{ object.get_kind_display }}</dd><dt>Ticket service</dt><dd>{{ object.get_ticket_provider_display }}</dd></dl>
+<p>This clears the selected ticket service and event ID, and switches off booking on this website. Visitors will see <strong>Tickets coming soon</strong> instead of the booking box and external booking link.</p>
+<p>This does not delete the event in Luma or another ticket service, cancel bookings, send emails or change the guest list. Any existing booking links shared elsewhere will still work.</p>
+<p>Festival and Awards Night remain on this website, with their dates, venues and programmes unchanged. The other event’s ticket booking is not changed.</p>
+<p>To reconnect later, choose the ticket service, enter its event ID and switch booking on again. Unsaved changes on the editing screen are not applied here.</p>
+<form method="post" class="edit-form">{% csrf_token %}<div class="save-bar"><a href="{% url 'editor_edit' section='events' pk=object.pk %}">Cancel</a><button type="submit" name="confirm" value="disconnect">Yes, disconnect ticket booking</button></div></form>
+{% endblock %}

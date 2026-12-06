@@ -1,0 +1,381 @@
+{
+  "site": {
+    "brand_name": "The Diversity Bridge Awards",
+    "hero_title": "Your culture. Our city. One big celebration.",
+    "hero_intro": "A festival where Aberdeen’s minority communities share their culture with the city, and an awards night celebrating change across Scotland.",
+    "about_intro": "A Scottish charity based in Aberdeen, building bridges, celebrating diversity and strengthening communities.",
+    "welcome_note": "",
+    "contact_email": "bridgebuilders@diversitybridge.org.uk",
+    "phone": "07719 326 053",
+    "charity_number": "SC053270",
+    "award_story_eyebrow": "The awards themselves",
+    "award_story_heading": "Made from the Granite City",
+    "award_story_intro": "Aberdeen is built from granite. Its streets, bridges and buildings share the same silver-grey stone, flecked with crystals that catch the light. Our awards start from that stone: nine Story Stones and one Keystone, which together make a bridge.",
+    "story_stone_eyebrow": "Awards 01 to 09",
+    "story_stone_heading": "Every bridge is built stone by stone",
+    "keystone_eyebrow": "Award 10 · Lifetime Contribution to Community and Equality",
+    "keystone_heading": "The stone that holds the arch together",
+    "award_concept_note": "Design concepts. Sizes and materials will be confirmed once a fabricator has quoted and made a sample. Real granite is heavy and can chip. The awards are made from a granite-effect stone that has the same silver-grey speckle and polishes to a deep shine, but is lighter to carry across a stage and tough enough to keep for years.",
+    "story_stone_copy": "A bridge needs stones to walk on. Each of the nine category winners receives a Story Stone: a slim plaque in polished granite-effect stone, standing in a navy base.\n\nIt carries the change the winner made, in the words of someone it helped. One line from the nomination evidence is engraved beneath the awards logo, followed by the award's name and the winner's name.\n\nEach base carries a thin line in its award's own colour. Nine colours, nine threads, one bridge.",
+    "keystone_copy": "In an arch, the keystone is the last stone set in place, at the very top. It locks every other stone into position. Without it, the arch cannot stand.\n\nThat is why our Lifetime Contribution award is the Keystone. It honours someone whose work has held communities together over many years, and given others something to build on.\n\nThe arch is made of nine granite-effect stones: four on each side, rising to meet the ninth at the top. Set into the middle of that ninth stone is a wedge of polished brass, the piece that locks the arch together.\n\nIts nine stones stand for the night's nine Story Stones. The brass at its heart stands for a lifetime that holds them together.\n\nThe arch sits on a navy plinth carrying the logo, the award title and the winner's name. The Keystone is presented last. It closes the night.",
+    "maker_ethics_copy": "Every award is made by makers who are paid and credited by name. Makers’ names will be added once the awards are commissioned."
+  },
+  "edition": {
+    "slug": "first-edition",
+    "label": "First edition",
+    "judging_timing": "Judging timing is still to be confirmed. Organisers will share the approved schedule.",
+    "festival_showcase_details": "Festival showcase arrangements are still to be confirmed. Organisers will share the approved details privately.",
+    "year": null
+  },
+  "categories": [
+    {
+      "slug": "community-champion",
+      "position": 1,
+      "name": "Community Champion of the Year",
+      "audience": "Person",
+      "tags": [
+        "people"
+      ],
+      "summary": "Someone who's made their community fairer, closer or stronger.",
+      "description": "Recognises an individual who has made an outstanding contribution to their community by tackling inequality, supporting underrepresented people, bringing communities together or improving people's lives through sustained commitment and action.",
+      "judging_questions": [
+        "What is different in the community because of them?",
+        "Two people who can speak to that difference",
+        "How long have they kept it going?"
+      ],
+      "object_type": "stone",
+      "special_requirement": ""
+    },
+    {
+      "slug": "young-changemaker",
+      "position": 2,
+      "name": "Young Changemaker of the Year",
+      "audience": "Aged 16 to 25",
+      "tags": [
+        "people",
+        "young"
+      ],
+      "summary": "A young person leading change: challenging racism, including others, starting something.",
+      "description": "Celebrates a young person who has shown leadership, initiative and a commitment to positive social change. This could include challenging racism, promoting inclusion, supporting peers or leading a community project.",
+      "judging_questions": [
+        "What did they start, lead or change?",
+        "Who took part or benefited?",
+        "What happened as a result?"
+      ],
+      "object_type": "stone",
+      "special_requirement": "age"
+    },
+    {
+      "slug": "grassroots-organisation",
+      "position": 3,
+      "name": "Grassroots Organisation of the Year",
+      "audience": "Community group",
+      "tags": [
+        "organisations"
+      ],
+      "summary": "A community-led group making a real local difference.",
+      "description": "Recognises a community-led organisation, small charity or voluntary group making a meaningful difference through locally driven initiatives, community participation and practical action to address inequality or disadvantage.",
+      "judging_questions": [
+        "Who does it reach, and how many?",
+        "How does the community shape the work?",
+        "Results over the last one to two years"
+      ],
+      "object_type": "stone",
+      "special_requirement": ""
+    },
+    {
+      "slug": "inclusive-employer",
+      "position": 4,
+      "name": "Inclusive Employer of the Year",
+      "audience": "Private sector",
+      "tags": [
+        "organisations"
+      ],
+      "summary": "A business where everyone gets a fair shot and feels valued.",
+      "description": "Celebrates a private-sector business with a genuine commitment to equality, diversity and inclusion through fair recruitment, inclusive workplace practices, staff development, accessible opportunities and a culture where people feel valued.",
+      "judging_questions": [
+        "Workforce data over time: hiring, progression and pay gaps where available",
+        "What do staff say, in their own words?",
+        "Which policies are actually in use?"
+      ],
+      "object_type": "stone",
+      "special_requirement": ""
+    },
+    {
+      "slug": "public-service",
+      "position": 5,
+      "name": "Public Service Excellence Award",
+      "audience": "Public sector",
+      "tags": [
+        "organisations"
+      ],
+      "summary": "A public service that works better for every community.",
+      "description": "Recognises a public-sector organisation, team or service that has improved equality, accessibility, representation or outcomes for diverse communities, through innovative service delivery, community engagement or removing barriers to public services.",
+      "judging_questions": [
+        "Changes in who uses the service, or in their outcomes",
+        "Barriers found and removed",
+        "Feedback from the communities served"
+      ],
+      "object_type": "stone",
+      "special_requirement": ""
+    },
+    {
+      "slug": "volunteer",
+      "position": 6,
+      "name": "Volunteer of the Year",
+      "audience": "Person",
+      "tags": [
+        "people"
+      ],
+      "summary": "Someone whose time and care have changed lives.",
+      "description": "Celebrates an exceptional volunteer whose generosity, dedication and compassion have made a demonstrable difference, giving their time, skills and energy to support others and strengthen their communities.",
+      "judging_questions": [
+        "What do they give, and for how long?",
+        "The difference to the people they support",
+        "Words from those people"
+      ],
+      "object_type": "stone",
+      "special_requirement": ""
+    },
+    {
+      "slug": "education-opportunity",
+      "position": 7,
+      "name": "Education and Opportunity Award",
+      "audience": "Education",
+      "tags": [
+        "organisations"
+      ],
+      "summary": "A school, college or programme opening doors to learning.",
+      "description": "Recognises a school, college, university, training provider or educational initiative that promotes inclusion, tackles barriers to learning, celebrates cultural diversity and helps people from underrepresented backgrounds fulfil their potential.",
+      "judging_questions": [
+        "Changes in participation, attainment or progression",
+        "Barriers to learning that were removed",
+        "Learner and family voice"
+      ],
+      "object_type": "stone",
+      "special_requirement": ""
+    },
+    {
+      "slug": "race-equality-inclusion",
+      "position": 8,
+      "name": "Race Equality and Inclusion Award",
+      "audience": "Person or organisation",
+      "tags": [
+        "people",
+        "organisations"
+      ],
+      "summary": "Action that challenges racism and makes lasting change.",
+      "description": "Recognises an individual or organisation that has taken meaningful action to challenge racism, reduce discrimination, promote equal opportunities and create lasting improvements in racial equity, representation and inclusion.",
+      "judging_questions": [
+        "The specific actions taken",
+        "Measurable shifts in representation or experience",
+        "How is the change kept in place?"
+      ],
+      "object_type": "stone",
+      "special_requirement": ""
+    },
+    {
+      "slug": "partnership-positive-change",
+      "position": 9,
+      "name": "Partnership for Positive Change Award",
+      "audience": "Two or more organisations",
+      "tags": [
+        "partnerships",
+        "organisations"
+      ],
+      "summary": "Organisations achieving together what none could alone.",
+      "description": "Celebrates two or more organisations working together on a shared community challenge. Judges consider the strength of the partnership, community involvement, innovation and the measurable difference achieved together.",
+      "judging_questions": [
+        "What did each partner bring?",
+        "What did you achieve together?",
+        "How was the community involved?"
+      ],
+      "object_type": "stone",
+      "special_requirement": "partners"
+    },
+    {
+      "slug": "lifetime-contribution",
+      "position": 10,
+      "name": "Lifetime Contribution to Community and Equality Award",
+      "audience": "Person",
+      "tags": [
+        "people"
+      ],
+      "summary": "A lifetime of work for equality and community. The final award of the night.",
+      "description": "Honours an individual whose sustained contribution over many years has advanced equality, inclusion, social justice or community development: lasting influence, service to others and a legacy that inspires future generations.",
+      "judging_questions": [
+        "Contribution sustained over many years",
+        "People and organisations shaped by it",
+        "The legacy others now carry on"
+      ],
+      "object_type": "keystone",
+      "special_requirement": ""
+    }
+  ],
+  "events": [
+    {
+      "kind": "festival",
+      "dress_code": "",
+      "title": "Cultural Exchange Festival",
+      "price_label": "Free",
+      "venue": "Aberdeen",
+      "access_details": "Access and travel details will follow once the venue is confirmed.",
+      "ticket_provider": "luma"
+    },
+    {
+      "kind": "awards",
+      "dress_code": "black tie, or your own tradition’s finest. Kilts, agbada, saris and gele all welcome.",
+      "title": "Awards Night",
+      "price_label": "Early bird £60, then standard £75 · Booking not yet open",
+      "venue": "Aberdeen",
+      "access_details": "Access and travel details will follow once the venue is confirmed.",
+      "ticket_provider": "luma"
+    }
+  ],
+  "festival_programme": [
+    {
+      "time_label": "11:00",
+      "title": "The bridge walk",
+      "description": "Every community walks in to its own music.",
+      "position": 1
+    },
+    {
+      "time_label": "12:00",
+      "title": "Food from home",
+      "description": "Free food from four cuisines: African, Asian, Scottish and Eastern European.",
+      "position": 2
+    },
+    {
+      "time_label": "13:00",
+      "title": "Swap a skill",
+      "description": "Learn a ceilidh step, a drum beat or a word of Doric.",
+      "position": 3
+    },
+    {
+      "time_label": "14:00",
+      "title": "Meet the finalists",
+      "description": "The nominees show the city what changed.",
+      "position": 4
+    },
+    {
+      "time_label": "15:30",
+      "title": "Makers’ market",
+      "description": "Textiles, prints and crafts from many heritages.",
+      "position": 5
+    },
+    {
+      "time_label": "16:30",
+      "title": "Story circle",
+      "description": "Elders and young people swap the stories that brought them here.",
+      "position": 6
+    },
+    {
+      "time_label": "18:00",
+      "title": "One dance floor",
+      "description": "Ceilidh, highlife, bhangra and more, until close.",
+      "position": 7
+    }
+  ],
+  "awards_programme": [
+    {
+      "time_label": "18:00",
+      "title": "Reception",
+      "description": "",
+      "position": 1
+    },
+    {
+      "time_label": "19:00",
+      "title": "Dinner",
+      "description": "",
+      "position": 2
+    },
+    {
+      "time_label": "20:00",
+      "title": "Nine Story Stones",
+      "description": "",
+      "position": 3
+    },
+    {
+      "time_label": "21:30",
+      "title": "The Keystone",
+      "description": "",
+      "position": 4
+    },
+    {
+      "time_label": "22:00",
+      "title": "Dance",
+      "description": "",
+      "position": 5
+    }
+  ],
+  "welcome_languages": [
+    [
+      "gd",
+      "Fàilte"
+    ],
+    [
+      "sco",
+      "Fit like?"
+    ],
+    [
+      "pl",
+      "Witamy"
+    ],
+    [
+      "ig",
+      "Nnọọ"
+    ],
+    [
+      "ar",
+      "أهلاً وسهلاً"
+    ],
+    [
+      "lt",
+      "Sveiki"
+    ],
+    [
+      "yo",
+      "Ẹ káàbọ̀"
+    ],
+    [
+      "zh",
+      "欢迎"
+    ],
+    [
+      "ak",
+      "Akwaaba"
+    ],
+    [
+      "hi",
+      "स्वागत है"
+    ],
+    [
+      "lv",
+      "Laipni lūdzam"
+    ],
+    [
+      "sw",
+      "Karibu"
+    ],
+    [
+      "ro",
+      "Bun venit"
+    ],
+    [
+      "uk",
+      "Ласкаво просимо"
+    ],
+    [
+      "tl",
+      "Mabuhay"
+    ],
+    [
+      "fr",
+      "Bienvenue"
+    ],
+    [
+      "en",
+      "Welcome"
+    ]
+  ]
+}

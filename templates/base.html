@@ -1,0 +1,106 @@
+{% load static %}<!doctype html>
+<html lang="en-GB" data-theme="system">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#171e4b">
+<title>{% block title %}The Diversity Bridge Awards · Aberdeen{% endblock %}</title>
+<meta name="description" content="Two celebrations in Aberdeen. A free Cultural Exchange Festival and awards for positive change across Scotland.">{% if is_local_preview %}<meta name="robots" content="noindex,nofollow">{% endif %}<link rel="icon" href="{% static 'img/brand/icons/favicon.svg' %}" type="image/svg+xml">
+<link rel="stylesheet" href="{% static 'css/brand.css' %}">
+<link rel="stylesheet" href="{% static 'css/client-checkpoint.css' %}">
+<link rel="stylesheet" href="{% static 'css/client-rollout.css' %}">
+<script defer src="{% static 'js/brand.js' %}">
+</script>
+<link rel="icon" href="{% static 'img/brand/icons/favicon.ico' %}" sizes="any">
+<link rel="apple-touch-icon" href="{% static 'img/brand/icons/apple-touch-icon-180.png' %}">
+<link rel="stylesheet" href="{% static 'css/email-update.css' %}">
+<meta property="og:site_name" content="The Diversity Bridge Awards">
+<meta property="og:title" content="The Diversity Bridge Awards">
+<meta property="og:description" content="Two days in Aberdeen: a free Cultural Exchange Festival and awards for change across Scotland.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="{{ request.scheme }}://{{ request.get_host }}{% static 'img/awards/awards-share-1200x630.jpg' %}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">{% block extra_head %}{% endblock %}</head>
+<body class="{% block body_class %}{% endblock %}">
+<a class="skip-link" href="#main">Skip to content</a>
+{% if is_local_preview %}<aside class="local-banner">
+<div class="wrap">
+<strong>Local application</strong>
+<span>Not a public awards round. Entries are stored on this computer; check email transport status in the organiser area.</span>
+</div>
+</aside>{% endif %}
+<header class="site-header">
+<div class="wrap header-row">
+<a class="client-brand" href="/" aria-label="The Diversity Bridge Awards home">
+<img class="brand-logo logo-light" src="{% static 'img/brand/logo-horizontal-for-light-backgrounds.svg' %}" alt="The Diversity Bridge Awards" width="320" height="51">
+<img class="brand-logo logo-dark" src="{% static 'img/brand/logo-horizontal-for-dark-backgrounds.svg' %}" alt="The Diversity Bridge Awards" width="320" height="51">
+</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav">Menu <span aria-hidden="true">+</span>
+</button>
+<nav id="primary-nav" class="primary-nav" aria-label="Main navigation">
+<a href="/festival/"{% if request.path == '/festival/' %} aria-current="page"{% endif %}>Festival</a>
+<a href="/awards/"{% if request.path == '/awards/' %} aria-current="page"{% endif %}>Awards</a>
+<a href="/partner/"{% if request.path == '/partner/' %} aria-current="page"{% endif %}>Partner</a>
+<a href="/about/"{% if request.path == '/about/' %} aria-current="page"{% endif %}>About</a>{% if edition.results_stage != 'pending' %}<a href="/results/">Results</a>{% endif %}</nav>
+<div class="header-actions">
+<button type="button" class="theme-toggle" aria-label="Switch colour theme" title="Switch light and dark theme">
+<span aria-hidden="true">◐</span>
+</button>
+<a class="button button-small" href="/nominate/">Nominate <span aria-hidden="true">↗</span>
+</a>
+</div>
+</div>
+</header>
+{% if messages %}<div class="wrap flash-messages" aria-live="polite">{% for message in messages %}<div class="flash {{ message.tags }}">{{ message }}</div>{% endfor %}</div>{% endif %}
+<main id="main" tabindex="-1">{% block content %}{% endblock %}</main>
+<footer class="site-footer">
+<div class="wrap">
+<div class="footer-top">
+<a class="brand brand-footer" href="/">
+<img class="brand-logo logo-light" src="{% static 'img/brand/logo-horizontal-for-light-backgrounds.svg' %}" alt="The Diversity Bridge Awards" width="320" height="51">
+<img class="brand-logo logo-dark" src="{% static 'img/brand/logo-horizontal-for-dark-backgrounds.svg' %}" alt="The Diversity Bridge Awards" width="320" height="51">
+<span>Many threads.<br>One bridge.</span>
+</a>
+<p>An annual celebration of change in racial equity, inclusion, representation and community wellbeing.<br>
+{% if site.charity_website_url %}<a href="{{ site.charity_website_url }}" rel="noopener">Run by Diversity Bridge SCIO ↗</a>{% else %}Run by Diversity Bridge SCIO{% endif %}
+</p>
+<div>
+<span class="eyebrow">Start a conversation</span>
+<a class="footer-email" href="mailto:{{ site.contact_email|default:'bridgebuilders@diversitybridge.org.uk' }}">{{ site.contact_email|default:'bridgebuilders@diversitybridge.org.uk' }} ↗</a>
+<nav class="social-links" aria-label="Diversity Bridge social media">
+{% if site.youtube_url %}<a href="{{ site.youtube_url }}" rel="noopener noreferrer" aria-label="YouTube">
+<img src="{% static 'img/social/youtube.svg' %}" width="20" height="20" alt="" aria-hidden="true"> YouTube ↗</a>{% endif %}
+{% if site.facebook_url %}<a href="{{ site.facebook_url }}" rel="noopener noreferrer" aria-label="Facebook">
+<img src="{% static 'img/social/facebook.svg' %}" width="20" height="20" alt="" aria-hidden="true"> Facebook ↗</a>{% endif %}
+{% if site.linkedin_url %}<a href="{{ site.linkedin_url }}" rel="noopener noreferrer" aria-label="LinkedIn">
+<img src="{% static 'img/social/linkedin.svg' %}" width="20" height="20" alt="" aria-hidden="true"> LinkedIn ↗</a>{% endif %}
+{% if site.x_url %}<a href="{{ site.x_url }}" rel="noopener noreferrer" aria-label="X">
+<img src="{% static 'img/social/x.svg' %}" width="20" height="20" alt="" aria-hidden="true"> X ↗</a>{% endif %}
+{% if site.instagram_url %}<a href="{{ site.instagram_url }}" rel="noopener noreferrer" aria-label="Instagram">
+<img src="{% static 'img/social/instagram.svg' %}" width="20" height="20" alt="" aria-hidden="true"> Instagram ↗</a>{% endif %}
+</nav>
+<p>
+{% if site.phone_uri %}<a href="{{ site.phone_uri }}">{{ site.phone }}</a>{% else %}<span>{{ site.phone|default:'07719 326 053' }}</span>{% endif %}
+</p>
+<p>Scottish Charity No. {{ site.charity_number|default:'SC053270' }}</p>
+{% if site.postal_address %}<address>{{ site.postal_address }}</address>{% endif %}
+</div>
+</div>{% include 'partials/sponsor.html' with sponsor=headline_sponsor label="Headline partner · Presenting the Keystone" %}<div class="footer-bottom">
+<span>Hosted in Aberdeen. Open across Scotland. © {% now "Y" %} Diversity Bridge SCIO</span>
+<nav aria-label="Footer navigation">
+<a href="/results/">Finalists &amp; winners</a>
+<a href="/partner/">Partner</a>
+<a href="/privacy/">Privacy notice</a>
+<a href="{% url 'editor_home' %}">Edit website</a>
+{% if request.user.is_authenticated %}{% if request.user.is_staff %}<a href="/manage/">Organiser</a>
+<a href="/staff/outbox/">Email outbox</a>{% endif %}<a href="/judge/">Judge area</a>
+<form action="/staff/logout/" method="post" class="inline-form">{% csrf_token %}<button class="text-button" type="submit">Sign out</button>
+</form>
+{% else %}<a href="/staff/login/">Team sign-in</a>{% endif %}
+</nav>
+</div>
+</div>
+</footer>
+</body>
+</html>

@@ -1,0 +1,9 @@
+{% extends 'editor/base.html' %}
+{% block content %}
+<p class="eyebrow">Website content · Partners</p><h1>Delete partner?</h1>
+<p class="lead">You are about to delete <strong>{{ object.name }}</strong>.</p>
+<dl><dt>Edition</dt><dd>{{ object.edition }}</dd><dt>Placement</dt><dd>{{ object.get_slot_type_display }}{% if object.category_id %} — {{ object.category.name }}{% else %} — Both days and Lifetime Keystone{% endif %}</dd></dl>
+<p>This removes this partner's public name and logo from the website. This partner place becomes available again. The edition, award and other partners are not deleted.</p>
+<p><strong>This cannot be undone here.</strong> To show the partner again, you would need to add it again and upload its logo.</p>
+<form method="post" class="edit-form">{% csrf_token %}<div class="save-bar"><a href="{% url 'editor_edit' section='partners' pk=object.pk %}">Cancel</a><button type="submit" name="confirm" value="delete">Yes, delete this partner</button></div></form>
+{% endblock %}

@@ -1,0 +1,11 @@
+{% load static %}
+<section aria-label="Partner availability">
+<p class="help">Start with the edition, then choose an available placement. To change a partner already listed, open its existing record rather than adding it again.</p>
+<p class="help"><a href="{% url 'editor_section' section='partners' %}">Open the Partners list</a> to edit an assigned place.</p>
+<div id="partner-occupied"><h2>Already assigned in this edition</h2><ul>{% for partner in form.occupied_partners %}<li><a href="{{ partner.url }}">Edit existing partner — {{ partner.label }}</a></li>{% empty %}<li>No other partners assigned.</li>{% endfor %}</ul></div>
+<p id="partner-availability" class="help" role="status" aria-live="polite"></p>
+{% if form.errors or choices_refreshed %}<p class="notice" role="status">{% if form.errors %}Nothing was saved.{% else %}Choices updated; nothing saved yet.{% endif %} If you selected a new logo, choose the image file again before saving. Browsers cannot refill a file chooser after a page is returned. Any previously saved logo stays unchanged unless you successfully save a replacement or choose Clear.</p>{% endif %}
+<noscript><p class="help">After changing edition or placement, choose <strong>Update placement choices</strong> below before continuing. This does not save. Select your logo after updating the choices.</p></noscript>
+{{ form.partner_choices|json_script:'partner-choices' }}
+<script src="{% static 'js/partner-editor.js' %}" defer></script>
+</section>

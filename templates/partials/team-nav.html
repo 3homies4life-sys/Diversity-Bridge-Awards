@@ -1,0 +1,1 @@
+<nav class="team-nav" aria-label="Team workspace">{% if request.user.is_staff %}<a href="{% url 'organiser_dashboard' %}">Entries & status</a><a href="{% url 'outbox' %}">Email outbox</a><a href="/manage/">Content & settings</a>{% endif %}<a href="{% url 'judge_dashboard' %}">Assigned judging</a></nav>

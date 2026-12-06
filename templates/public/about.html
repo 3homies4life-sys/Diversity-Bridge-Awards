@@ -1,0 +1,57 @@
+{% extends 'base.html' %}{% load static %}{% block title %}About the celebration · The Diversity Bridge Awards{% endblock %}{% block content %}
+<header class="page-opening">
+<div class="wrap">
+<div class="opening-copy">
+<p class="eyebrow">Diversity Bridge SCIO · Aberdeen</p>
+<h1>A city where <br>we all belong.</h1>
+<p class="lede">{{ site.about_intro }} The Festival and Awards Night bring that work into a shared celebration.</p>
+<div class="button-row">
+{% if site.charity_website_url %}<a href="{{ site.charity_website_url }}" rel="noopener">Visit the charity website <span aria-hidden="true">↗</span></a>{% endif %}
+</div>
+</div>
+</div>
+</header>
+<section class="section wrap about-layout">
+<div>
+<p class="eyebrow">What brings us together</p>
+<h2>Aberdeen belongs<br>to everyone.</h2>
+<ul class="about-values">
+<li>
+<h3>Culture, shared on its own terms.</h3>
+<p>The free Cultural Exchange Festival makes space for communities to share food, music, crafts and stories with the city.</p>
+</li>
+<li>
+<h3>Recognition rooted in evidence.</h3>
+<p>Ten awards celebrate racial equity, inclusion, representation and community wellbeing. They ask what changed, who benefited, how we know and whether it will last.</p>
+</li>
+<li>
+<h3>Local roots. Scotland-wide stories.</h3>
+<p>The celebration is hosted in Aberdeen. Nominations are open across Scotland, for people and organisations whose contribution makes a difference.</p>
+</li>
+</ul>
+<p class="motto">Many threads. One bridge.</p>
+</div>
+<aside class="welcome-note">
+<p class="eyebrow">A welcome from Edward</p>{% if site.welcome_note %}<h3>A note to our community.</h3>
+<div style="margin-top:20px">{{ site.welcome_note|linebreaks }}</div>{% else %}<h3>Words from<br>the team.</h3>
+<p>Edward’s welcome will appear here once approved. We have not written a quotation on his behalf.</p>{% endif %}<p>
+<strong>Get in touch</strong>
+<br>
+<a href="mailto:{{ site.contact_email }}">{{ site.contact_email }}</a>
+<br>
+{% if site.phone_uri %}<a href="{{ site.phone_uri }}">{{ site.phone }}</a>{% else %}<span>{{ site.phone }}</span>{% endif %}{% if site.charity_number %}<br>Scottish charity {{ site.charity_number }}{% endif %}</p>
+<nav class="social-links" aria-label="Diversity Bridge social media">
+{% if site.youtube_url %}<a href="{{ site.youtube_url }}" rel="noopener noreferrer" aria-label="YouTube">
+<img src="{% static 'img/social/youtube.svg' %}" width="20" height="20" alt="" aria-hidden="true"> YouTube ↗</a>{% endif %}
+{% if site.facebook_url %}<a href="{{ site.facebook_url }}" rel="noopener noreferrer" aria-label="Facebook">
+<img src="{% static 'img/social/facebook.svg' %}" width="20" height="20" alt="" aria-hidden="true"> Facebook ↗</a>{% endif %}
+{% if site.linkedin_url %}<a href="{{ site.linkedin_url }}" rel="noopener noreferrer" aria-label="LinkedIn">
+<img src="{% static 'img/social/linkedin.svg' %}" width="20" height="20" alt="" aria-hidden="true"> LinkedIn ↗</a>{% endif %}
+{% if site.x_url %}<a href="{{ site.x_url }}" rel="noopener noreferrer" aria-label="X">
+<img src="{% static 'img/social/x.svg' %}" width="20" height="20" alt="" aria-hidden="true"> X ↗</a>{% endif %}
+{% if site.instagram_url %}<a href="{{ site.instagram_url }}" rel="noopener noreferrer" aria-label="Instagram">
+<img src="{% static 'img/social/instagram.svg' %}" width="20" height="20" alt="" aria-hidden="true"> Instagram ↗</a>{% endif %}
+</nav>
+</aside>
+</section>
+{% endblock %}

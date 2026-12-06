@@ -1,0 +1,90 @@
+/* Compare awards, not marketing features. Reuse the site's approved theme tokens.
+   Start-aligned cards keep unopened neighbours compact when criteria are expanded. */
+.awards-page .award-catalogue {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 20px;
+  align-items: start;
+  border: 0;
+}
+.awards-page .award-card {
+  --category-accent: var(--red);
+  display: block;
+  min-width: 0;
+  padding: 22px;
+  border: 1px solid var(--line);
+  border-top: 5px solid var(--category-accent);
+  border-radius: 12px;
+  background: var(--surface);
+  overflow-wrap: anywhere;
+}
+.awards-page .award-card:nth-of-type(3n + 2) { --category-accent: var(--focus); }
+.awards-page .award-card:nth-of-type(3n) { --category-accent: var(--green); }
+.awards-page .award-card.keystone-card {
+  --category-accent: var(--red);
+  background: var(--pale);
+  border-width: 1px;
+  border-top-width: 5px;
+}
+.awards-page .category-top { grid-row: auto; }
+.awards-page .category-number {
+  display: block;
+  width: auto;
+  height: auto;
+  background: transparent;
+  border-radius: 0;
+  color: var(--category-accent);
+  font: 800 34px/1 var(--display);
+  margin-bottom: 14px;
+}
+.awards-page .award-intro h3 { font-size: 25px; line-height: 1.15; }
+.awards-page .audience {
+  display: inline-block;
+  max-width: 100%;
+  margin-top: 12px;
+  padding: 4px 9px;
+  border: 1px solid var(--line);
+  border-radius: 20px;
+  font-size: 11px;
+  line-height: 1.4;
+  letter-spacing: .04em;
+}
+.awards-page .award-intro > p { font-size: 16px; line-height: 1.5; margin-top: 14px; }
+.awards-page .object-label { font-size: 14px; margin-top: 18px; }
+.awards-page .award-partner { margin-top: 12px; font-size: 14px; color: var(--muted); }
+.awards-page .award-partner .sponsor-credit { margin: 0; padding: 0; border: 0; }
+.awards-page .award-partner .sponsor-credit > span { display: block; margin-bottom: 6px; }
+.awards-page .award-partner .sponsor-credit a { display: inline-block; max-width: 100%; min-height: 44px; }
+.awards-page .award-partner img {
+  width: 100%;
+  height: 96px;
+  max-height: none;
+  aspect-ratio: 3 / 1;
+  object-fit: contain;
+  padding: 10px;
+  background: #fff;
+}
+.awards-page .award-partner .sponsor-credit:has(img),
+.awards-page .award-partner .sponsor-credit a:has(img) { width: 100%; }
+.awards-page .award-criteria { border-top: 1px solid var(--line); margin-top: 18px; padding-top: 4px; }
+.awards-page .award-card summary { min-height: 44px; padding-block: 12px; font-size: 15px; }
+.awards-page .award-card details p,
+.awards-page .award-card details li { font-size: 16px; line-height: 1.5; }
+.awards-page .award-card details strong { font-size: 15px; }
+.awards-page .award-card .text-link { display: inline-flex; align-items: center; min-height: 44px; font-size: 15px; margin-top: 8px; }
+.awards-page .category-empty { grid-column: 1 / -1; }
+/* Supplied concept images have equal layout areas without cropping or distortion. */
+.awards-page .object-card figure img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  object-fit: contain;
+}
+.awards-page .award-concept img { width: 100%; height: auto; aspect-ratio: 16 / 9; object-fit: contain; }
+@media (max-width: 1050px) {
+  .awards-page .award-catalogue { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (max-width: 620px) {
+  .awards-page .award-catalogue { grid-template-columns: minmax(0, 1fr); gap: 16px; }
+  .awards-page .award-card { padding: 20px; }
+}
